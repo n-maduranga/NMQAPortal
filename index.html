@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>QA Intelligence Hub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+  <h1>QA Intelligence Hub 🚀</h1>
+  <p>Crafted by Nuwan Maduranga</p>
+</header>
+
+<div class="main">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+
+    <div class="brandBox">
+      <h3>QA Intelligence Hub</h3>
+      </div>
+
+    <!-- SECTION SWITCH -->
+    <div class="section-tabs">
+      <button onclick="switchSection('qa')" class="activeTab">QA Prep</button>
+      <button onclick="switchSection('projects')">My Projects</button>
+    </div>
+
+    <!-- QA SECTION -->
+    <div id="qaSection">
+
+      <div class="sidebar-top">
+
+        <input type="text"
+               placeholder="Search questions..."
+               onkeyup="searchQuestions(this.value)">
+
+        <div class="filter-buttons">
+          <button onclick="filterCategory('all')">All</button>
+          <button onclick="filterCategory('playwright')">Playwright</button>
+          <button onclick="filterCategory('selenium')">Selenium</button>
+          <button onclick="filterCategory('java')">Java</button>
+        </div>
+
+      </div>
+
+      <div id="questionList"></div>
+    </div>
+
+    <!-- PROJECT SECTION -->
+    <div id="projectSection" style="display:none;">
+
+      <div class="project-card">
+        <h4>Playwright Framework</h4>
+        <p>Automation framework using Playwright + TypeScript</p>
+        <a href="https://github.com/yourname/playwright-framework" target="_blank">View Repo</a>
+      </div>
+
+      <div class="project-card">
+        <h4>Selenium Java Framework</h4>
+        <p>Hybrid framework using Selenium + TestNG + Maven</p>
+        <a href="https://github.com/yourname/selenium-framework" target="_blank">View Repo</a>
+      </div>
+
+      <div class="project-card">
+        <h4>API Testing Framework</h4>
+        <p>REST API automation using RestAssured</p>
+        <a href="https://github.com/yourname/api-framework" target="_blank">View Repo</a>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- CONTENT -->
+  <div class="content">
+    <div class="heroCard">
+      <h2 id="title">Welcome 👋</h2>
+      <p id="difficulty"></p>
+      <div id="answer"></div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 All rights reserved – Nuwan Maduranga
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

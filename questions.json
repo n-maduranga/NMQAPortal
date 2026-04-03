@@ -1,0 +1,20 @@
+[
+  {
+    "category": "playwright",
+    "difficulty": "easy",
+    "question": "What is Playwright?",
+    "answer": "Playwright is a modern automation testing framework for web applications."
+  },
+  {
+    "category": "selenium",
+    "difficulty": "easy",
+    "question": "What is Selenium?",
+    "answer": "Selenium is a tool used for automating web browsers."
+  },
+  {
+    "category": "java",
+    "difficulty": "easy",
+    "question": "What is Java?",
+    "answer": "Java is a high-level programming language used in enterprise applications."
+  }
+]
